@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --color-primary: #001613;
+  --color-primary-container: #0d2c28;
+  --color-secondary-fixed: #b8f644;
+  --color-surface: #f9faf7;
+  --color-surface-dim: #d9dad8;
+  --color-surface-bright: #f9faf7;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f4f1;
+  --color-surface-container: #edeeeb;
+  --color-surface-container-high: #e7e8e6;
+  --color-surface-container-highest: #e2e3e0;
+  --color-on-surface: #191c1b;
+  --color-on-surface-variant: #414847;
+  --color-inverse-surface: #2e312f;
+  --color-inverse-on-surface: #f0f1ee;
+  --color-outline: #717977;
+  --color-outline-variant: #c1c8c6;
+  --color-surface-tint: #46645f;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #75948f;
+  --color-inverse-primary: #adcdc7;
+  --color-secondary: #486800;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #b8f644;
+  --color-on-secondary-container: #4d6e00;
+  --color-tertiary: #00170d;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #022e1e;
+  --color-on-tertiary-container: #6e9782;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #c8e9e3;
+  --color-primary-fixed-dim: #adcdc7;
+  --color-on-primary-fixed: #01201c;
+  --color-on-primary-fixed-variant: #2f4c47;
+  --color-secondary-fixed-dim: #9ed825;
+  --color-on-secondary-fixed: #131f00;
+  --color-on-secondary-fixed-variant: #354e00;
+  --color-tertiary-fixed: #c1ecd4;
+  --color-tertiary-fixed-dim: #a5d0b9;
+  --color-on-tertiary-fixed: #002114;
+  --color-on-tertiary-fixed-variant: #274e3d;
+  --color-background: #f9faf7;
+  --color-on-background: #191c1b;
+  --color-surface-variant: #e2e3e0;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", sans-serif;
+  --font-label: "Inter", sans-serif;
+  
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+}
+
+/* Custom visual utilities */
+.hero-curve {
+  border-bottom-left-radius: 50% 12vw;
+  border-bottom-right-radius: 50% 12vw;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body {
+  @apply bg-surface text-on-surface antialiased selection:bg-secondary-fixed/50;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}

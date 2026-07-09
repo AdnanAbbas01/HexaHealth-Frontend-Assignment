@@ -1,0 +1,6 @@
+{
+  "name": "HexaHealth - Medical Blockchain Platform",
+  "description": "Decentralized EHR record verification, role-based consensus oracle layers, and sovereign patient wallet authentication for next-generation clinical networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
